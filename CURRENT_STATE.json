@@ -1,6 +1,9 @@
 {
-  "reviewed_date": "2026-12-04",
+  "reviewed_date": "2026-12-06",
   "status": "new exercise scaffold",
+  "focus": "Self-written Python tests for security rules; introductory exercises first",
+  "intended_areas": ["AppSec", "AI-agent security", "Cloud Security", "Azure Security"],
+  "pytest_suite_implemented": false,
   "completed_implementations": 0,
   "exercises": [
     {"id": "01-functions", "status": "to_do"},
