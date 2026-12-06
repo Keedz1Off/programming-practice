@@ -2,7 +2,7 @@
 
 **I practice writing Python tests for security rules.**
 
-My focus is AppSec, AI-agent security, Cloud Security and Azure Security. I learn Python fundamentals, then use them to turn a rule into a test.
+My focus is AppSec, AI-agent security and Cloud Security. I learn Python fundamentals, then use them to turn a rule into a test.
 
 Rule → normal and negative cases → pytest assertions → check the actual response and state → regression test.
 

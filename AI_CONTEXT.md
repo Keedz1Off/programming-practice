@@ -1,6 +1,6 @@
 # AI context: Programming Practice
 
-Documentation reviewed: 2026-12-06. This is Stefan Somin / Keedz1Off's practice workspace for writing Python tests of security rules. The intended areas are AppSec, AI-agent security, Cloud Security and Azure Security. It currently contains exercise descriptions and a blank journal, with zero completed implementations and no pytest suite.
+Documentation reviewed: 2026-12-06. This is Stefan Somin / Keedz1Off's practice workspace for writing Python tests of security rules. The intended areas are AppSec, AI-agent security and Cloud Security. It currently contains exercise descriptions and a blank journal, with zero completed implementations and no pytest suite.
 
 Stefan explicitly wants to write the code himself. Explain the current concept, help define inputs and outputs, give a small task, then review his attempt. Do not silently fill exercise files or implement the proposed agent-security library. A later explicit request can authorize code implementation.
 

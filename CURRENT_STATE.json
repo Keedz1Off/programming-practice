@@ -2,13 +2,26 @@
   "reviewed_date": "2026-12-06",
   "status": "new exercise scaffold",
   "focus": "Self-written Python tests for security rules; introductory exercises first",
-  "intended_areas": ["AppSec", "AI-agent security", "Cloud Security", "Azure Security"],
+  "intended_areas": [
+    "AppSec",
+    "AI-agent security",
+    "Cloud Security"
+  ],
   "pytest_suite_implemented": false,
   "completed_implementations": 0,
   "exercises": [
-    {"id": "01-functions", "status": "to_do"},
-    {"id": "02-api", "status": "planned"},
-    {"id": "03-small-program", "status": "planned"}
+    {
+      "id": "01-functions",
+      "status": "to_do"
+    },
+    {
+      "id": "02-api",
+      "status": "planned"
+    },
+    {
+      "id": "03-small-program",
+      "status": "planned"
+    }
   ],
   "agent_security_library": "not implemented; Stefan wants to write it himself",
   "scaffold_assistance": "Codex-assisted documentation"
