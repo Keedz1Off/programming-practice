@@ -6,13 +6,7 @@ My focus is AppSec, AI-agent security and Cloud Security. I learn Python fundame
 
 Rule → normal and negative cases → pytest assertions → check the actual response and state → regression test.
 
-**Current state:** exercise briefs only; no completed implementations or pytest suite yet.
-
-## Exercises
-
-- **[01 — Functions and membership](exercises/01-functions/README.md)** — check an allowed-tool list. To do.
-- **[02 — JSON and a local API](exercises/02-api/README.md)** — read responses, handle invalid data and timeouts. Planned.
-- **[03 — A small program](exercises/03-small-program/README.md)** — implement a useful tool in small steps. Planned.
+**Current state:** practice workspace; no completed implementations or pytest suite yet.
 
 ## How I work
 

@@ -1,12 +1,12 @@
 # Learning journal
 
-No completed exercise entries yet.
+No completed practice entries yet.
 
-Copy this template when an exercise is attempted:
+Copy this template when a task is attempted:
 
 ```text
 Date:
-Exercise:
+Task:
 What I wanted the program to do:
 What I wrote myself:
 What I did not understand:
