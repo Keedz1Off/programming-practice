@@ -1,3 +1,7 @@
+# Current update: 2026-12-10
+
+agent.py now contains the learner's note reader. No guard, decorator, LLM or tests yet. Read NEXT_LESSON.md and CURRENT_STATE.json. Older snapshot below is historical.
+
 # AI context: Programming Practice
 
 Documentation reviewed: 2026-12-07. This is Stefan Somin / Keedz1Off's practice workspace for writing Python tests of security rules. The intended areas are AppSec, AI-agent security and Cloud Security. It currently contains project documentation and a blank journal, with zero completed implementations and no pytest suite. The previous exercise briefs and their directory were removed at Stefan's request.
