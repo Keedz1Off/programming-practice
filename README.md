@@ -6,7 +6,7 @@ My focus is AppSec, AI-agent security and Cloud Security. I learn Python fundame
 
 Rule → normal and negative cases → pytest assertions → check the actual response and state → regression test.
 
-**Current state:** [agent.py](agent.py) reads notes with owner metadata. Authorization, decorators, LLM and tests are not implemented yet.
+**Current state:** [agent.py](agent.py) reads notes with owner metadata. An ownership-check decorator is written but not applied to the reader. LLM integration and tests are not implemented yet.
 
 [Continue the lesson (Russian)](NEXT_LESSON.md)
 

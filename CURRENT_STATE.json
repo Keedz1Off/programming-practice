@@ -1,12 +1,12 @@
 {
   "reviewed_date": "2026-12-10",
-  "status": "first note reader; authorization not implemented",
+  "status": "owner-check decorator written but not applied to document reader",
   "implemented": [
-    "agent.py: NOTES ownership metadata and reader"
+    "agent.py: NOTES ownership metadata, only_owner decorator and document reader"
   ],
-  "verified": "python agent.py prints Message No 1",
+  "verified": "Source and repository copy are byte-identical; syntax parsed. Runtime authorization behavior not verified.",
   "pytest_suite_implemented": false,
   "agent_security_library": "not implemented",
-  "next_step": "owner check, decorator, then tests",
-  "assistance": "AI explanations; Codex copied existing learner code and documented progress"
+  "next_step": "Learner connects decorator to reader and writes authorization tests",
+  "assistance": "AI explanations; Codex copied saved learner code verbatim and updated progress notes"
 }

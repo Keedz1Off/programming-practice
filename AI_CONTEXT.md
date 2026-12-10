@@ -1,6 +1,6 @@
 # Current update: 2026-12-10
 
-agent.py now contains the learner's note reader. No guard, decorator, LLM or tests yet. Read NEXT_LESSON.md and CURRENT_STATE.json. Older snapshot below is historical.
+agent.py now contains the learner's note reader and only_owner decorator with an ownership check. The decorator is not applied to the reader. No LLM or tests yet. The code was copied verbatim at Stefan's request; do not fix or complete it without permission. Read NEXT_LESSON.md and CURRENT_STATE.json. Older snapshot below is historical.
 
 # AI context: Programming Practice
 
