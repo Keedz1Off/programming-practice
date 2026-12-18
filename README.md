@@ -14,4 +14,4 @@ Rule → normal and negative cases → pytest assertions → check the actual re
 
 I define the expected behavior, write the code myself and check normal and negative cases. AI can explain concepts and review my attempt; I record the help and my progress in the [journal](JOURNAL.md).
 
-[How I apply MatrixBound](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#programming-practice) · [AI context](AI_CONTEXT.md) · [Current state](CURRENT_STATE.json) · [Portfolio](https://github.com/Keedz1Off/AboutMe)
+[MatrixBound demo](https://github.com/Keedz1Off/MatrixBound-demo#workflow) · [AI context](AI_CONTEXT.md) · [Current state](CURRENT_STATE.json) · [Portfolio](https://github.com/Keedz1Off/AboutMe)
