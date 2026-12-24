@@ -1,17 +1,29 @@
 # Programming Practice
 
-**I practice writing Python tests for security rules.**
+**A notes assistant for hands-on AppSec and AI agent security practice.**
 
-My focus is AppSec, AI-agent security and Cloud Security. I learn Python fundamentals, then use them to turn a rule into a test.
+I'm building a small Python app that lets a signed-in user ask for their notes. The security rule is simple. Each user can read only the notes they own.
 
-Rule → normal and negative cases → pytest assertions → check the actual response and state → regression test.
+## Planned design
 
-**Current state:** [agent.py](agent.py) reads notes with owner metadata. An ownership-check decorator is written but not applied to the reader. LLM integration and tests are not implemented yet.
+```mermaid
+flowchart LR
+    User["User asks for their notes"] --> Agent["AI notes assistant"]
+    Agent -->|"list_my_notes()"| Tool["Python tool"]
+    Session["Server session"] -->|"Authenticated user ID"| Tool
+    Tool -->|"Filter by owner_id"| DB[("SQLite notes")]
+    CI["GitHub Actions"] --> Tests["Authorization tests"]
+    Tests -.-> Tool
+```
 
-[Continue the lesson (Russian)](NEXT_LESSON.md)
+The server session supplies the user ID. The tool uses it to select that user's notes from SQLite. The tests will check the exact note IDs returned for each test account.
+
+## Current progress
+
+[agent.py](agent.py) contains an in-memory note reader and a draft ownership check. A local SQLite practice database is ready for the SQL exercises. The next step is to connect the reader to SQLite and write the authorization tests.
 
 ## How I work
 
-I define the expected behavior, write the code myself and check normal and negative cases. AI can explain concepts and review my attempt; I record the help and my progress in the [journal](JOURNAL.md).
+I define the expected behavior, write the code myself and check normal and negative cases. AI helps me understand the code and review my attempts. I record my progress in the [journal](JOURNAL.md).
 
-[MatrixBound demo](https://github.com/Keedz1Off/MatrixBound-demo#workflow) · [AI context](AI_CONTEXT.md) · [Current state](CURRENT_STATE.json) · [Portfolio](https://github.com/Keedz1Off/AboutMe)
+[Continue the lesson (Russian)](NEXT_LESSON.md) · [Current state](CURRENT_STATE.json) · [AI context](AI_CONTEXT.md) · [MatrixBound demo](https://github.com/Keedz1Off/MatrixBound-demo#workflow) · [Portfolio](https://github.com/Keedz1Off/AboutMe)
